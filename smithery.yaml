@@ -1,0 +1,23 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+
+configSchema:
+  type: object
+  properties:
+    proLicenseKey:
+      type: string
+      title: Pro License Key
+      description: Optional Paddle Pro license key for high-frequency queries.
+
+commandFunction: |-
+  (config) => ({
+    command: 'npx',
+    args: ['-y', 'reddit-buyer-intent-mcp'],
+    env: {
+      MCP_PRO_KEY: config.proLicenseKey || ''
+    }
+  })
+
+exampleConfig:
+  proLicenseKey: "mcp_pro_sample"
