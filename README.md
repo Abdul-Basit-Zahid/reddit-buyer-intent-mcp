@@ -3,6 +3,7 @@
 [![smithery badge](https://smithery.ai/badge/reddit-buyer-intent-mcp)](https://smithery.ai/server/reddit-buyer-intent-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
+[![Live Visitors](https://komarev.com/ghpvc/?username=Abdul-Basit-Zahid-reddit-buyer-intent-mcp&label=Live+Visitors&color=0e75b6&style=flat)](https://github.com/Abdul-Basit-Zahid/reddit-buyer-intent-mcp)
 
 Reddit Buyer Intent & Social Listening MCP Server for Claude & Cursor. Detect purchase intent, tool alternatives, and complaints. Built for **Claude Desktop**, **Cursor IDE**, **Windsurf**, and **Cline**.
 
