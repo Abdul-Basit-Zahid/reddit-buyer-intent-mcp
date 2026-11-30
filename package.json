@@ -1,7 +1,7 @@
 {
   "name": "reddit-buyer-intent-mcp",
-  "version": "1.0.0",
-  "description": "Reddit Buyer Intent & Social Listening MCP Server for Claude & Cursor. Detect purchase intent, tool alternatives, and complaints.",
+  "version": "2.0.0",
+  "description": "Not working: Reddit search is not available. Every tool returns an error and no data.",
   "type": "module",
   "bin": {
     "reddit-buyer-intent-mcp": "./dist/index.js"
@@ -17,15 +17,7 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "claude",
-    "cursor",
-    "reddit",
-    "lead-generation",
-    "buyer-intent",
-    "social-listening",
-    "sentiment-analysis",
-    "smithery",
-    "glama"
+    "not-working"
   ],
   "author": "Abdul-Basit-Zahid",
   "license": "MIT",
